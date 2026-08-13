@@ -31,27 +31,27 @@ export const philosophy = [
   {
     n: "02",
     title: "Break it down to the real issue.",
-    desc: "The brief is rarely the problem. The work is finding what's actually blocking the user, the team, or the business.",
+    desc: "The brief is rarely the problem. The work is finding out what's actually blocking the user or the business.",
   },
   {
     n: "03",
     title: "Build what matters.",
-    desc: "Technical correctness is table stakes. I optimize for what users feel and what the business needs — not what's clever.",
+    desc: "Technical correctness is table stakes. I'd rather build the thing users feel the benefit of than the thing that's clever.",
   },
   {
     n: "04",
     title: "Ask the awkward questions.",
-    desc: "If a decision feels off, I'll say so before code is written, not after. Quietly going along is the expensive option.",
+    desc: "If a decision feels off, I say so before the code gets written. Going along quietly tends to cost far more later.",
   },
   {
     n: "05",
     title: "Push back with reasons.",
-    desc: "Strong opinions, loosely held — but only when I can articulate the trade-off. Disagreement without alternatives is just noise.",
+    desc: "Strong opinions, loosely held, and only when I can name the trade-off. If I can't offer an alternative, I hold off until I can.",
   },
   {
     n: "06",
     title: "Ship, then own it.",
-    desc: "Code in production is the only code that counts. I stay accountable past launch — through the bugs, the metrics, the iteration.",
+    desc: "Code only counts once it's in production. After launch I stick around for the bugs and keep iterating on the metrics.",
   },
 ];
 
@@ -87,7 +87,7 @@ export const work = [
     year: "2023 — 2024",
     via: undefined,
     tag: "Web3 / Fintech",
-    problem: "Make fractional solar-panel investment feel as straightforward as buying a normal product — while everything underneath runs on smart contracts.",
+    problem: "Make fractional solar-panel investment feel as straightforward as buying a normal product, while everything underneath runs on smart contracts.",
     contribution: "Senior frontend on the marketplace and hybrid mobile app. NFT minting flows, wallet UX, dashboard for energy returns.",
     stack: ["Angular", "Ionic", "NestJS", "Solidity", "Web3"],
     featured: false,
@@ -99,7 +99,7 @@ export const work = [
     year: "2022 — 2023",
     via: undefined,
     tag: "EdTech / PWA",
-    problem: "Children's reading PWA in three South African languages, with a coloring-book layer — accessibility-first, low-bandwidth-friendly.",
+    problem: "Children's reading PWA in three South African languages, with a coloring-book layer. Accessibility-first and low-bandwidth-friendly.",
     contribution: "Architecture, state design, offline behavior, multilingual content pipeline.",
     stack: ["Angular", "NgRx", "Firebase", "PWA"],
     featured: false,
@@ -112,7 +112,7 @@ export const work = [
     via: undefined,
     tag: "Consumer / Hybrid",
     problem: "Bring a mall shopping experience into a hybrid app for a major financial services brand.",
-    contribution: "Frontend across the consumer app — flows, state, performance work on lower-end Android.",
+    contribution: "Frontend across the consumer app: flows, state, performance work on lower-end Android.",
     stack: ["Angular", "NgRx", "Ionic", "Capacitor"],
     featured: false,
   },
@@ -127,7 +127,7 @@ export const experience = [
     bullets: [
       "Lead and contribute on flagship client projects: Raptor, Mirai, Momint, SBA Reading, ANDTHIS.",
       "Code review and standards across squads. Mentor junior engineers.",
-      "Cross-functional with design, product, QA — sprint planning to release.",
+      "Cross-functional with design, product and QA, from sprint planning to release.",
     ],
   },
   {
